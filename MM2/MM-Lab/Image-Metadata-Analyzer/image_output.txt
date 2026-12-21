@@ -1,0 +1,18 @@
+==========================================
+IMAGE METADATA REPORT
+==========================================
+File Name       : enhanced_image.jpg
+File Size       : 116.49 KB
+File Format     : WebP
+Width           : 1086 pixels
+Height          : 1448 pixels
+Resolution      : Not Available
+Color Mode      : RGB
+
+EXIF Metadata
+------------------------------------------
+No EXIF metadata found.
+
+ICC Profile
+------------------------------------------
+Embedded color profile found.

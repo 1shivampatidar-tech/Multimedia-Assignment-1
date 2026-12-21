@@ -1,0 +1,19 @@
+==========================================
+AUDIO METADATA REPORT
+==========================================
+File Name       : input_audio.mp3
+File Size       : 328.16 KB
+Container       : MP2/3 (MPEG audio layer 2/3)
+Duration        : 10.501219 seconds
+
+AUDIO
+------------------------------------------
+Codec           : MP3 (MPEG audio layer 3)
+Channels        : 2
+Channel Layout  : stereo
+Sampling Rate   : 44100 Hz
+Bit Rate        : 255999 bps
+
+METADATA
+------------------------------------------
+No additional metadata found.

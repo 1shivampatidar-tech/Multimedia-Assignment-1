@@ -1,0 +1,27 @@
+==========================================
+VIDEO METADATA REPORT
+==========================================
+File Name       : input_video.mp4
+File Size       : 2767.09 KB
+Container       : QuickTime / MOV
+Duration        : 12.752833 seconds
+
+VIDEO
+------------------------------------------
+Resolution      : 480 x 864
+Frame Rate      : 60/1 (60 FPS)
+Bit Rate        : 1635834
+Codec           : H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10
+
+AUDIO
+------------------------------------------
+Codec           : AAC (Advanced Audio Coding)
+Channels        : 2
+Sampling Rate   : 44100 Hz
+Bit Rate        : 137745
+
+METADATA
+------------------------------------------
+major_brand     : mp42
+minor_version   : 0
+compatible_brands: mp42isom
